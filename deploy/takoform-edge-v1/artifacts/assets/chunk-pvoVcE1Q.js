@@ -1,0 +1,1 @@
+import{Lh as E}from"./main-SM5HJGRG.js";var e=class extends E{async requestReview(){}};export{e as StoreReviewWeb};

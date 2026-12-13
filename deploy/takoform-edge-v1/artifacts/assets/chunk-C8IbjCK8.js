@@ -1,0 +1,1 @@
+import{Fh as t,Mh as E$1,Ph as p,kh as i}from"./main-SM5HJGRG.js";var E={isNativePlatform:E$1,isAndroidWebView:t,isIosNative:p,isElectron:i};var A=()=>globalThis.CapacitorWebFetch??fetch;export{E as n,A as t};

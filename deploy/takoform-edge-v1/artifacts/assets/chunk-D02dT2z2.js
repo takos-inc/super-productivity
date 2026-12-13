@@ -1,0 +1,1 @@
+import{n as E}from"./chunk-C8IbjCK8.js";import{Bh as Z,Qv as r}from"./main-SM5HJGRG.js";var p=(t,n)=>{if(!n||t.readTimeout===void 0)return t;let e=r({},t);return delete e.connectTimeout,e};var P=t=>Z.request(p(t,E.isIosNative));export{p as n,P as t};

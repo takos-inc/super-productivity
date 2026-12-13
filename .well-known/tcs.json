@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "tcs.repo/v1",
+  "id": "super-productivity",
+  "modulePath": "deploy/takoform-edge-v1",
+  "kind": "worker",
+  "surface": "service",
+  "provider": "edge",
+  "category": "productivity",
+  "tags": [
+    "productivity",
+    "tasks",
+    "kanban",
+    "time-tracking",
+    "pomodoro"
+  ],
+  "suggestedName": "super-productivity",
+  "name": {
+    "ja": "Super Productivity",
+    "en": "Super Productivity"
+  },
+  "description": {
+    "ja": "タスク管理、カンバンボード、日次プランナー、ポモドーロタイマー、作業時間記録を一つにまとめたオフライン対応のオープンソース生産性アプリです。日本語 UI にも対応します。",
+    "en": "An open-source offline-first task manager, Kanban planner, Pomodoro focus timer, and time tracker that runs entirely in the browser with multilingual UI including English and Japanese."
+  },
+  "badge": {
+    "ja": "すぐ試せる",
+    "en": "Quick start"
+  },
+  "iconUrl": "src/assets/icons/icon-512x512.png"
+}

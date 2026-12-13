@@ -1,0 +1,1 @@
+import{Lh as E}from"./main-SM5HJGRG.js";var t=class extends E{beforeExit(i){throw this.unimplemented(`Not implemented on web.`)}finish(i){throw this.unimplemented(`Not implemented on web.`)}};export{t as BackgroundTaskWeb};
